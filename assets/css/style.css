@@ -589,3 +589,8 @@ header .header-right .div {
     border: 1px solid red;
     margin: 50px auto;
 }
+.main3 .main3-box {
+    width: 1248px;
+    height: 108px;
+    border: 1px solid black;
+}
