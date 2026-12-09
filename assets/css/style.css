@@ -594,3 +594,12 @@ header .header-right .div {
     height: 108px;
     border: 1px solid black;
 }
+.main3 .main3-box .text {
+    width: 832px;
+    height: 108px;
+    border: 1px solid red;
+    
+}
+.main3 .main3-box .text h1 {
+    font-size: 60px;
+}
