@@ -595,16 +595,22 @@ header .header-right .div {
     border: 1px solid black;
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 5px;
-    
+    align-items: end;
+
 }
 .main3 .main3-box .text {
     width: 832px;
     height: 108px;
     border: 1px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 
 }
 .main3 .main3-box .text h1 {
     font-size: 60px;
+}
+.main3 .main3-box .text p {
+    color: gray;
+    font-size: 20px;
 }
