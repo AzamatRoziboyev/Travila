@@ -593,12 +593,16 @@ header .header-right .div {
     width: 1248px;
     height: 108px;
     border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
 }
 .main3 .main3-box .text {
     width: 832px;
     height: 108px;
     border: 1px solid red;
-    
+
 }
 .main3 .main3-box .text h1 {
     font-size: 60px;
