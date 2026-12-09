@@ -588,12 +588,15 @@ header .header-right .div {
     height: 627px;
     border: 1px solid red;
     margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 .main3 .main3-box {
-    width: 1248px;
+    width: 1245px;
     height: 108px;
-    border: 1px solid black;
     display: flex;
+    margin: auto;
     justify-content: space-between;
     align-items: end;
 
@@ -601,10 +604,10 @@ header .header-right .div {
 .main3 .main3-box .text {
     width: 832px;
     height: 108px;
-    border: 1px solid red;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    padding: 5px;
 
 }
 .main3 .main3-box .text h1 {
@@ -613,4 +616,19 @@ header .header-right .div {
 .main3 .main3-box .text p {
     color: gray;
     font-size: 20px;
+}
+.main3 .main3-box .view {
+    width: 154px;
+    height: 52px;
+    color: white;
+    border: none;
+    font-size: 15px;
+    background-color: black;
+    border-radius: 50px;
+    
+}
+.main3 .main3-footer {
+    width: 1245px;
+    height: 492px;
+    border: 1px solid red;
 }
