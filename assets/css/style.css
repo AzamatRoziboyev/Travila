@@ -632,3 +632,40 @@ header .header-right .div {
     height: 492px;
     border: 1px solid red;
 }
+.main3 .main3-footer .box {
+    width: 288px;
+    height: 223px;
+    box-shadow: 0px 0px 2px 1px gray;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+
+}
+.main3 .main3-footer .box img {
+    width: 256px;
+    height: 114px;
+    border-radius: 20px;
+}
+.main3 .main3-footer .box .foter {
+    width: 256px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main3 .main3-footer .box p {
+    font-size: 20px;
+    font-weight: 700;
+}
+.main3 .main3-footer .box .foter span {
+    color: gray;
+}
+.main3 .main3-footer .box .foter button {
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    border: none;
+
+}
