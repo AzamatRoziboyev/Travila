@@ -586,7 +586,6 @@ header .header-right .div {
 .main3 {
     width: 1248px;
     height: 627px;
-    border: 1px solid red;
     margin: 50px auto;
     display: flex;
     flex-direction: column;
@@ -636,7 +635,6 @@ header .header-right .div {
 .main3 .main3-footer {
     width: 1245px;
     height: 492px;
-    border: 1px solid red;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     padding: 15px;
