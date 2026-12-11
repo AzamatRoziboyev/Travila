@@ -592,6 +592,7 @@ header .header-right .div {
     flex-direction: column;
     justify-content: space-between;
 }
+
 .main3 .main3-box {
     width: 1245px;
     height: 108px;
@@ -601,6 +602,7 @@ header .header-right .div {
     align-items: end;
 
 }
+
 .main3 .main3-box .text {
     width: 832px;
     height: 108px;
@@ -610,13 +612,16 @@ header .header-right .div {
     padding: 5px;
 
 }
+
 .main3 .main3-box .text h1 {
     font-size: 60px;
 }
+
 .main3 .main3-box .text p {
     color: gray;
     font-size: 20px;
 }
+
 .main3 .main3-box .view {
     width: 154px;
     height: 52px;
@@ -625,8 +630,9 @@ header .header-right .div {
     font-size: 15px;
     background-color: black;
     border-radius: 50px;
-    
+
 }
+
 .main3 .main3-footer {
     width: 1245px;
     height: 492px;
@@ -636,10 +642,12 @@ header .header-right .div {
     padding: 15px;
     gap: 10px;
 }
+
 .main3 .main3-footer .box:active {
     transform: scale(0.9);
     border: 3px solid green;
 }
+
 .main3 .main3-footer .box {
     width: 288px;
     height: 223px;
@@ -651,11 +659,13 @@ header .header-right .div {
     padding: 15px;
 
 }
+
 .main3 .main3-footer .box img {
     width: 256px;
     height: 114px;
     border-radius: 20px;
 }
+
 .main3 .main3-footer .box .foter {
     width: 256px;
     height: 35px;
@@ -663,13 +673,16 @@ header .header-right .div {
     justify-content: space-between;
     align-items: center;
 }
+
 .main3 .main3-footer .box p {
     font-size: 20px;
     font-weight: 700;
 }
+
 .main3 .main3-footer .box .foter span {
     color: gray;
 }
+
 .main3 .main3-footer .box .foter button {
     width: 27px;
     height: 27px;
